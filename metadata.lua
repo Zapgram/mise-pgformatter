@@ -4,26 +4,17 @@
 
 PLUGIN = { -- luacheck: ignore
     -- Required: Tool name (lowercase, no spaces)
-    name = "<TOOL>",
+    name = "pgformatter",
 
     -- Required: Plugin version (not the tool version)
     version = "1.0.0",
 
     -- Required: Brief description of the tool
-    description = "A mise tool plugin for <TOOL>",
+    description = "A mise tool plugin for pgFormatter",
 
     -- Required: Plugin author/maintainer
-    author = "<GITHUB_USER>",
+    author = "Zapgram",
 
     -- Optional: Repository URL for plugin updates
-    updateUrl = "https://github.com/<GITHUB_USER>/mise-<TOOL>",
-
-    -- Optional: Minimum mise runtime version required
-    minRuntimeVersion = "0.2.0",
-
-    -- Optional: Legacy version files this plugin can parse
-    -- legacyFilenames = {
-    --     ".<TOOL>-version",
-    --     ".<TOOL>rc"
-    -- }
+    updateUrl = "https://github.com/Zapgram/mise-pgformatter",
 }
