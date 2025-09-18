@@ -18,4 +18,4 @@ jobs:
       - uses: jdx/mise-action@v2
       - run: mise run ci
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.INFRABOT_READ_ONLY_GITHUB_ACCESS_TOKEN }}
