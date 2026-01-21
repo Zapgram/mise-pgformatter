@@ -8,9 +8,18 @@ function PLUGIN:Available(ctx)
 
     local repo_url = "https://api.github.com/repos/darold/pgFormatter/tags"
 
-    -- mise automatically handles GitHub authentication - no manual token setup needed
+    local headers = {
+        ["Accept"] = "application/vnd.github.v3+json",
+    }
+
+    local github_token = os.getenv("MISE_GITHUB_TOKEN") or os.getenv("GITHUB_TOKEN") or os.getenv("GH_TOKEN")
+    if github_token and github_token ~= "" then
+        headers["Authorization"] = "token " .. github_token
+    end
+
     local resp, err = http.get({
         url = repo_url,
+        headers = headers,
     })
 
     if err ~= nil then
